@@ -1,0 +1,99 @@
+Transaction_ID,Transaction_Date,Customer_Name,Product,Category,City,Salesperson,Quantity,Unit_Price,Payment_Method,Customer_Type,Total_Sales,Kode_Cabang,Status
+TRX001,2026-08-01,Pelanggan 001,Wireless Mouse,Aksesoris,Yogyakarta,Andi,2.0,125000.0,Cash,Non-Member,250000.0,CBG04,Aktif
+TRX006,2026-08-06,Pelanggan 006,Headset,Elektronik,Yogyakarta,Andi,3.0,325000.0,Debit Card,Member,975000.0,CBG04,Aktif
+TRX002,2026-08-02,Pelanggan 002,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,3.0,450000.0,Debit Card,Member,1350000.0,CBG01,Aktif
+TRX005,2026-08-05,Pelanggan 005,Webcam HD,Elektronik,Bandung,Sari,2.0,375000.0,Cash,Non-Member,750000.0,CBG02,Aktif
+TRX003,2026-08-03,Pelanggan 003,USB-C Hub,Aksesoris,Surabaya,Rina,4.0,275000.0,Transfer,Non-Member,1100000.0,CBG03,Aktif
+TRX004,2026-08-04,Pelanggan 004,Laptop Stand,Aksesoris,Semarang,Dimas,1.0,220000.0,E-Wallet,Member,220000.0,CBG05,Aktif
+TRX007,2026-08-07,Pelanggan 007,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,4.0,110000.0,Transfer,Non-Member,440000.0,CBG01,Aktif
+TRX008,2026-08-08,Tidak Diketahui,SSD External 1TB,Penyimpanan,Surabaya,Rina,1.0,1250000.0,E-Wallet,Member,1250000.0,CBG03,Aktif
+TRX009,2026-08-09,Pelanggan 009,Power Bank 10000mAh,Elektronik,Semarang,Dimas,2.0,280000.0,Cash,Non-Member,560000.0,CBG05,Aktif
+TRX010,2026-08-10,Pelanggan 010,Kabel HDMI,Aksesoris,Bandung,Sari,3.0,85000.0,Debit Card,Member,255000.0,CBG02,Aktif
+TRX011,2026-08-11,Pelanggan 011,Wireless Mouse,Aksesoris,Yogyakarta,Andi,4.0,125000.0,Transfer,Non-Member,500000.0,CBG04,Aktif
+TRX012,2026-08-12,Pelanggan 012,Mechanical Keyboard,Elektronik,Jakarta,Nadia,1.0,450000.0,E-Wallet,Member,450000.0,CBG01,Aktif
+TRX013,2026-08-13,Pelanggan 013,USB-C Hub,Aksesoris,Surabaya,Rina,2.0,275000.0,Cash,Non-Member,550000.0,CBG03,Aktif
+TRX014,2026-08-14,Pelanggan 014,Laptop Stand,Aksesoris,Semarang,Dimas,3.0,220000.0,Debit Card,Member,660000.0,CBG05,Aktif
+TRX015,2026-08-15,Pelanggan 015,Webcam HD,Elektronik,Bandung,Sari,4.0,375000.0,Transfer,Non-Member,1500000.0,CBG02,Aktif
+TRX016,2026-08-16,Pelanggan 016,Headset,Elektronik,Yogyakarta,Andi,1.0,325000.0,E-Wallet,Member,325000.0,CBG04,Aktif
+TRX017,2026-08-17,Pelanggan 017,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,2.0,110000.0,Cash,Non-Member,220000.0,CBG01,Aktif
+TRX018,2026-08-18,Pelanggan 018,SSD External 1TB,Penyimpanan,Surabaya,Rina,3.0,1250000.0,Debit Card,Member,3750000.0,CBG03,Aktif
+TRX019,2026-08-19,Pelanggan 019,Power Bank 10000mAh,Tidak Diketahui,Semarang,Dimas,4.0,280000.0,Transfer,Non-Member,1120000.0,CBG05,Aktif
+TRX020,2026-08-20,Pelanggan 020,Kabel HDMI,Aksesoris,Bandung,Sari,1.0,85000.0,E-Wallet,Member,85000.0,CBG02,Aktif
+TRX022,2026-08-22,Pelanggan 022,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,3.0,450000.0,Debit Card,Member,1350000.0,CBG01,Aktif
+TRX023,2026-08-23,Pelanggan 023,USB-C Hub,Aksesoris,Surabaya,Rina,4.0,275000.0,Transfer,Non-Member,1100000.0,CBG03,Aktif
+TRX024,2026-08-24,Pelanggan 024,Laptop Stand,Aksesoris,Semarang,Dimas,1.0,220000.0,E-Wallet,Member,220000.0,CBG05,Aktif
+TRX025,2026-08-25,Pelanggan 025,Webcam HD,Elektronik,Bandung,Sari,2.0,375000.0,Cash,Non-Member,750000.0,CBG02,Aktif
+TRX026,2026-08-26,Pelanggan 026,Headset,Elektronik,Yogyakarta,Andi,3.0,325000.0,Debit Card,Member,975000.0,CBG04,Aktif
+TRX027,2026-08-27,Pelanggan 027,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,4.0,110000.0,Transfer,Non-Member,440000.0,CBG01,Aktif
+TRX028,2026-08-28,Pelanggan 028,SSD External 1TB,Penyimpanan,Surabaya,Rina,2.0,1250000.0,E-Wallet,Member,1250000.0,CBG03,Aktif
+TRX029,2026-08-01,Pelanggan 029,Power Bank 10000mAh,Elektronik,Semarang,Dimas,2.0,280000.0,Cash,Non-Member,560000.0,CBG05,Aktif
+TRX030,2026-08-02,Pelanggan 030,Wireless Mouse,Aksesoris,Bandung,Sari,3.0,85000.0,Debit Card,Member,255000.0,CBG02,Aktif
+TRX031,2026-08-03,Pelanggan 031,Wireless Mouse,Aksesoris,Yogyakarta,Andi,4.0,125000.0,Transfer,Non-Member,500000.0,CBG04,Aktif
+TRX032,2026-08-04,Pelanggan 032,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,1.0,450000.0,Transfer,Member,450000.0,CBG01,Aktif
+TRX033,2026-08-05,Pelanggan 033,USB-C Hub,Aksesoris,Surabaya,Rina,2.0,275000.0,Cash,Non-Member,550000.0,CBG03,Aktif
+TRX034,2026-08-06,Pelanggan 034,Laptop Stand,Aksesoris,Semarang,Dimas,3.0,220000.0,Tidak Diketahui,Member,660000.0,CBG05,Aktif
+TRX035,2026-08-07,Pelanggan 035,Webcam HD,Elektronik,Bandung,Sari,4.0,375000.0,Transfer,Non-Member,1500000.0,CBG02,Aktif
+TRX036,2026-08-08,Pelanggan 036,Headset,Elektronik,Yogyakarta,Andi,,325000.0,E-Wallet,Member,325000.0,CBG04,Aktif
+TRX037,2026-08-09,Pelanggan 037,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,2.0,110000.0,Cash,Non-Member,220000.0,CBG01,Aktif
+TRX038,2026-08-10,Pelanggan 038,SSD External 1TB,Penyimpanan,Surabaya,Rina,3.0,1250000.0,Debit Card,Member,3750000.0,CBG03,Aktif
+TRX039,2026-08-11,Pelanggan 039,Power Bank 10000mAh,Elektronik,Semarang,Dimas,4.0,280000.0,Transfer,Non-Member,1120000.0,CBG05,Aktif
+TRX040,2026-08-12,Pelanggan 040,Kabel HDMI,Aksesoris,Bandung,Sari,1.0,85000.0,E-Wallet,Member,85000.0,CBG02,Aktif
+TRX041,2026-08-13,Pelanggan 041,Wireless Mouse,Aksesoris,Yogyakarta,Andi,2.0,125000.0,Cash,Non-Member,250000.0,CBG04,Aktif
+TRX042,2026-08-14,Pelanggan 042,Mechanical Keyboard,Aksesoris,Jakarta,Rina,3.0,450000.0,Debit Card,Member,1350000.0,CBG01,Aktif
+TRX043,2026-08-15,Pelanggan 043,USB-C Hub,Aksesoris,Surabaya,Rina,4.0,275000.0,Transfer,Non-Member,1100000.0,CBG03,Aktif
+TRX044,2026-08-16,Pelanggan 044,Laptop Stand,Aksesoris,Semarang,Dimas,1.0,220000.0,E-Wallet,Member,220000.0,CBG05,Aktif
+TRX045,2026-08-17,Pelanggan 045,Webcam HD,Elektronik,Bandung,Sari,2.0,375000.0,Cash,Non-Member,750000.0,CBG02,Aktif
+TRX046,2026-08-18,Pelanggan 046,Headset,Elektronik,Yogyakarta,Andi,3.0,325000.0,Debit Card,Member,975000.0,CBG04,Aktif
+TRX047,2026-08-19,Pelanggan 047,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,,110000.0,Transfer,Non-Member,440000.0,CBG01,Aktif
+TRX048,2026-08-20,Pelanggan 048,SSD External 1TB,Penyimpanan,Surabaya,Rina,1.0,1250000.0,E-Wallet,Member,1250000.0,CBG03,Aktif
+TRX049,2026-08-21,Pelanggan 049,Power Bank 10000mAh,Elektronik,Semarang,Dimas,2.0,280000.0,Cash,Non-Member,560000.0,CBG05,Aktif
+TRX050,2026-08-22,Pelanggan 050,Kabel HDMI,Aksesoris,Bandung,Sari,3.0,85000.0,Debit Card,Member,255000.0,CBG02,Aktif
+TRX051,2026-08-23,Pelanggan 051,Wireless Mouse,Aksesoris,Yogyakarta,Andi,4.0,125000.0,E-Wallet,Non-Member,500000.0,CBG04,Aktif
+TRX052,2026-08-24,Pelanggan 052,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,1.0,450000.0,E-Wallet,Member,450000.0,CBG01,Aktif
+TRX053,2026-08-25,Pelanggan 053,USB-C Hub,Aksesoris,Surabaya,Rina,2.0,275000.0,Cash,Non-Member,550000.0,CBG03,Aktif
+TRX054,2026-08-26,Pelanggan 054,Laptop Stand,Aksesoris,Semarang,Dimas,3.0,220000.0,Debit Card,Member,660000.0,CBG05,Aktif
+TRX055,2026-08-27,Pelanggan 055,Webcam HD,Elektronik,Bandung,Sari,4.0,375000.0,Transfer,Non-Member,1500000.0,CBG02,Aktif
+TRX056,2026-08-28,Pelanggan 056,Headset,Elektronik,Bandung,Andi,1.0,325000.0,E-Wallet,Member,325000.0,CBG02,Aktif
+TRX057,2026-08-01,Pelanggan 057,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,2.0,110000.0,Cash,Non-Member,220000.0,CBG01,Aktif
+TRX058,2026-08-02,Pelanggan 058,SSD External 1TB,Penyimpanan,Surabaya,Rina,3.0,1250000.0,Debit Card,Member,3750000.0,CBG03,Aktif
+TRX059,2026-08-03,Pelanggan 059,Power Bank 10000mAh,Elektronik,Semarang,Dimas,4.0,280000.0,Transfer,Non-Member,1120000.0,CBG05,Aktif
+TRX060,2026-08-04,Pelanggan 060,Kabel HDMI,Aksesoris,Bandung,Sari,1.0,85000.0,E-Wallet,Non-Member,85000.0,CBG02,Aktif
+TRX061,2026-08-05,Pelanggan 061,Wireless Mouse,Aksesoris,Yogyakarta,Andi,2.0,125000.0,Cash,Non-Member,250000.0,CBG04,Aktif
+TRX062,2026-08-06,Pelanggan 062,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,3.0,125000.0,Debit Card,Member,1350000.0,CBG01,Aktif
+TRX063,2026-08-07,Pelanggan 063,USB-C Hub,Aksesoris,Surabaya,Rina,4.0,275000.0,Transfer,Non-Member,1100000.0,CBG03,Aktif
+TRX064,2026-08-08,Pelanggan 064,Laptop Stand,Aksesoris,Jakarta,Dimas,1.0,220000.0,E-Wallet,Member,220000.0,CBG01,Aktif
+TRX065,2026-08-09,Pelanggan 065,Webcam HD,Elektronik,Bandung,Sari,2.0,375000.0,Cash,Non-Member,750000.0,CBG02,Aktif
+TRX066,2026-08-10,Pelanggan 066,Headset,Elektronik,Yogyakarta,Andi,3.0,325000.0,Debit Card,Member,975000.0,CBG04,Aktif
+TRX067,2026-08-11,Pelanggan 067,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,4.0,110000.0,Transfer,Non-Member,440000.0,CBG01,Aktif
+TRX068,2026-08-12,Pelanggan 068,Headset,Penyimpanan,Surabaya,Rina,1.0,1250000.0,E-Wallet,Member,1250000.0,CBG03,Aktif
+TRX069,2026-08-13,Pelanggan 069,Power Bank 10000mAh,Elektronik,Semarang,Dimas,2.0,280000.0,Cash,Non-Member,560000.0,CBG05,Aktif
+TRX070,2026-08-14,Pelanggan 070,Kabel HDMI,Aksesoris,Bandung,Sari,3.0,85000.0,Debit Card,Member,255000.0,CBG02,Aktif
+TRX071,2026-08-19,Pelanggan 071,Wireless Mouse,Aksesoris,Yogyakarta,Andi,4.0,125000.0,Transfer,Non-Member,500000.0,CBG04,Aktif
+TRX072,2026-08-16,Pelanggan 072,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,1.0,450000.0,E-Wallet,Member,450000.0,CBG01,Aktif
+TRX073,2026-08-17,Tidak Diketahui,USB-C Hub,Aksesoris,Surabaya,Rina,2.0,275000.0,Cash,Non-Member,550000.0,CBG03,Aktif
+TRX074,2026-08-18,Pelanggan 074,Laptop Stand,Aksesoris,Semarang,Dimas,3.0,220000.0,Debit Card,Member,660000.0,CBG05,Aktif
+TRX076,2026-08-20,Pelanggan 076,Headset,Elektronik,Yogyakarta,Andi,1.0,325000.0,E-Wallet,Member,325000.0,CBG04,Aktif
+TRX077,2026-08-21,Pelanggan 077,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,2.0,110000.0,Cash,Non-Member,220000.0,CBG01,Aktif
+TRX078,2026-08-22,Pelanggan 078,SSD External 1TB,Penyimpanan,Surabaya,Rina,3.0,1250000.0,Debit Card,Member,3750000.0,CBG03,Aktif
+TRX079,2026-08-23,Pelanggan 079,Power Bank 10000mAh,Elektronik,Semarang,Dimas,4.0,280000.0,Transfer,Non-Member,1120000.0,CBG05,Aktif
+TRX080,2026-08-24,Pelanggan 080,Kabel HDMI,Aksesoris,Bandung,Sari,1.0,85000.0,E-Wallet,Member,85000.0,CBG02,Aktif
+TRX081,2026-08-25,Pelanggan 081,Wireless Mouse,Aksesoris,Yogyakarta,Andi,2.0,125000.0,Cash,Non-Member,250000.0,CBG04,Aktif
+TRX082,2026-08-26,Pelanggan 082,Mechanical Keyboard,Aksesoris,Surabaya,Nadia,3.0,450000.0,Debit Card,Member,1350000.0,CBG03,Aktif
+TRX083,2026-08-27,Pelanggan 083,USB-C Hub,Aksesoris,Surabaya,Rina,4.0,275000.0,Transfer,Non-Member,1100000.0,CBG03,Aktif
+TRX084,2026-08-28,Pelanggan 084,Laptop Stand,Aksesoris,Semarang,Dimas,,220000.0,E-Wallet,Member,220000.0,CBG05,Aktif
+TRX085,2026-08-01,Pelanggan 085,Webcam HD,Elektronik,Bandung,Sari,2.0,375000.0,Cash,Non-Member,750000.0,CBG02,Aktif
+TRX086,2026-08-02,Pelanggan 086,Headset,Elektronik,Yogyakarta,Andi,3.0,325000.0,Debit Card,Member,975000.0,CBG04,Aktif
+TRX087,2026-08-03,Pelanggan 087,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,4.0,110000.0,Transfer,Non-Member,440000.0,CBG01,Aktif
+TRX088,2026-08-04,Pelanggan 088,SSD External 1TB,Penyimpanan,Surabaya,Rina,1.0,1250000.0,E-Wallet,Member,1250000.0,CBG03,Aktif
+TRX089,2026-08-05,Pelanggan 089,Power Bank 10000mAh,Elektronik,Semarang,Dimas,2.0,280000.0,Cash,Non-Member,560000.0,CBG05,Aktif
+TRX090,2026-08-06,Pelanggan 090,Kabel HDMI,Aksesoris,Bandung,Sari,3.0,85000.0,Debit Card,Member,255000.0,CBG02,Aktif
+TRX091,2026-08-07,Pelanggan 091,Wireless Mouse,Aksesoris,Yogyakarta,Andi,4.0,125000.0,Transfer,Non-Member,500000.0,CBG04,Aktif
+TRX092,2026-08-08,Pelanggan 092,Mechanical Keyboard,Aksesoris,Jakarta,Nadia,1.0,,E-Wallet,Member,450000.0,CBG01,Aktif
+TRX093,2026-08-09,Pelanggan 093,USB-C Hub,Aksesoris,Surabaya,Rina,2.0,275000.0,Cash,Non-Member,550000.0,CBG03,Aktif
+TRX094,2026-08-10,Pelanggan 094,Laptop Stand,Aksesoris,Semarang,Dimas,3.0,220000.0,Debit Card,Member,660000.0,CBG05,Aktif
+TRX095,2026-08-11,Pelanggan 095,Webcam HD,Elektronik,Bandung,Sari,4.0,375000.0,Transfer,Non-Member,1500000.0,CBG02,Aktif
+TRX096,2026-08-12,Pelanggan 096,Headset,Elektronik,Yogyakarta,Andi,1.0,325000.0,E-Wallet,Member,325000.0,CBG04,Aktif
+TRX097,2026-08-13,Pelanggan 097,Flashdisk 64GB,Penyimpanan,Jakarta,Nadia,2.0,110000.0,Cash,Non-Member,220000.0,CBG01,Aktif
+TRX098,2026-08-14,Pelanggan 098,SSD External 1TB,Penyimpanan,Surabaya,Rina,3.0,1250000.0,Debit Card,Member,3750000.0,CBG03,Aktif
+TRX099,2026-08-15,Pelanggan 099,Power Bank 10000mAh,Elektronik,Semarang,Dimas,4.0,280000.0,Transfer,Non-Member,1120000.0,CBG05,Aktif
+TRX100,2026-08-16,Pelanggan 100,Kabel HDMI,Aksesoris,Bandung,Sari,1.0,85000.0,E-Wallet,Member,85000.0,CBG02,Aktif
